@@ -1,0 +1,8 @@
+{
+  "versionCode": 10600,
+  "versionName": "1.6.0",
+  "url": "https://raw.githubusercontent.com/Ayoubzaanouni/7reels-releases/main/7reels-1.6.0.apk",
+  "size": 3346402,
+  "sha256": "4a4aa8efa44866743e2c743dca63ab5518ef537836870f0e695f03c940d61026",
+  "notes": "- Everything is native now, except signing in (and the account's own pages), which stays on the site.\n- Films and Séries: every title, page after page, with the site's filters (sort, genre, country, language, service).\n- Title pages: the cast and « Plus comme ça » (the community's picks, then TMDB's). Actor pages with their films and series.\n- Accueil: « Pour toi » (signed in), the most watched on 7Reels in your country, 7Reels trends, community favourites.\n- « Signaler un problème » from a title's page and the player.\n- Share a playlist (signed in); a shared playlist opens in the app and can be copied into Ma liste.\n- FAQ, help and legal pages shown natively, with a search.\n- Réglages: the app's language (Français / English) and your country."
+}
