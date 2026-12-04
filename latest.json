@@ -1,0 +1,8 @@
+{
+  "versionCode": 10500,
+  "versionName": "1.5.0",
+  "url": "https://raw.githubusercontent.com/Ayoubzaanouni/7reels-releases/main/7reels-1.5.0.apk",
+  "size": 3297102,
+  "sha256": "2e99263e182aa40d2349fb51191e35fcba15b25ab397f2e2b1c71d84094a99c1",
+  "notes": "- Ma liste, Mes séries, Calendrier and Réglages are now the app's own screens.\n- Ma liste: your playlists (create, rename, delete), the titles you watched and the ones you liked or disliked.\n- Each title's page has the site's buttons: Ma liste, Playlist (\"Enregistrer dans…\"), Vu, Suivre (series),\n  Noter (signed in) and Partager.\n- Episodes: a long press marks one, or every one up to it, as watched; \"Lire\" then goes on from there.\n- Mes séries: the series you follow, the next episode's date first; play the latest one or stop following.\n- Calendrier: films, new series and new episodes day by day, this month and the next three; your series first.\n- Réglages: your account, the player (autoplay, subtitles, picture format), downloads, updates, cache.\n- Everything you change in the app is changed on the site, and on your account when you're signed in."
+}
