@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "note": "Published to the releases repo as config.json; the app reads it at launch (see RemoteConfig.kt). Servers: URL templates with {id} {s} {e}; a key that exists replaces the built-in one. strigil: the site's newest server, not yet checked in the app (last in the order; remove it here if it fails).",
+  "servers": [
+    {
+      "key": "strigil",
+      "label": "Strigil",
+      "movie": "https://strigil.cc/embed/movie/{id}?embedKey=key_c90081fa77254eb5&autoPlay=true",
+      "tv": "https://strigil.cc/embed/tv/{id}/{s}/{e}?embedKey=key_c90081fa77254eb5&autoPlay=true"
+    }
+  ],
+  "disabled": [],
+  "order": [
+    "videasy",
+    "vidfastvc",
+    "vidbolt",
+    "vidfast",
+    "vidcore",
+    "vidsrc0",
+    "vidlink",
+    "vidnest",
+    "vidzee",
+    "vidrock",
+    "strigil"
+  ],
+  "block": []
+}

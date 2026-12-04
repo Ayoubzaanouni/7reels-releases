@@ -1,0 +1,8 @@
+{
+  "versionCode": 10700,
+  "versionName": "1.7.0",
+  "url": "https://raw.githubusercontent.com/Ayoubzaanouni/7reels-releases/main/7reels-1.7.0.apk",
+  "size": 3468969,
+  "sha256": "c7191d230ef045ba01819ca6a201c6e799b0aa2c35650860cfe6ea017faffae4",
+  "notes": "- A notification when a new version is out, even with the app closed (Réglages to turn it off).\n- Server fixes no longer need a new version: the app reads its server settings from the releases page. First use: the\n  site's newest server, Strigil.\n- Pictures are kept on the phone: screens open faster, use less data and show their pictures offline.\n- Reprendre follows you: what you watch here shows on your other devices (site or app) and the other way round.\n- Safer: only the site's own pages can talk to the app."
+}
