@@ -1,0 +1,8 @@
+{
+  "versionCode": 11000,
+  "versionName": "1.10.0",
+  "url": "https://raw.githubusercontent.com/Ayoubzaanouni/7reels-releases/main/7reels-1.10.0.apk",
+  "size": 5319513,
+  "sha256": "0a16d17cbe4ba989940a59fc0ca0ddf01fa5a650dc6abb65c93319a62aee96ad",
+  "notes": "- « Passer l'intro » for series: the app recognises the opening by its sound (no extra data, also for downloads)\n  and offers to skip it. It learns it from two episodes, then spots it in the next ones. Réglages to turn it off.\n- Servers blocked by your internet provider work: when the provider's DNS refuses a server's name, the app finds its\n  address with encrypted DNS (Cloudflare, Google). Nothing changes for the others. Réglages to turn it off.\n- Faster when a source is down: several servers give the same video; the app now tries really different ones\n  together, and skips the servers of a source that just failed.\n- New episodes: a notification when a series in « Mes séries » has a new episode, with « Télécharger ». Réglages to\n  turn it off.\n- Réglages › « Journal »: copies what's needed to understand a problem (no private data), to paste in a message."
+}

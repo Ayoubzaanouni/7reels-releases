@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "note": "Published to the releases repo as config.json; the app reads it at launch (see RemoteConfig.kt). Servers: URL templates with {id} {s} {e}; a key that exists replaces the built-in one. strigil: disabled on 2026-12-05, its domain strigil.cc no longer resolves (take it out of \"disabled\" if it comes back). min_version_code: versions below it must update (0: none); publish that version first.",
+  "servers": [
+    {
+      "key": "strigil",
+      "label": "Strigil",
+      "movie": "https://strigil.cc/embed/movie/{id}?embedKey=key_c90081fa77254eb5&autoPlay=true",
+      "tv": "https://strigil.cc/embed/tv/{id}/{s}/{e}?embedKey=key_c90081fa77254eb5&autoPlay=true"
+    }
+  ],
+  "disabled": ["strigil"],
+  "order": [
+    "videasy",
+    "vidfastvc",
+    "vidbolt",
+    "vidfast",
+    "vidcore",
+    "vidsrc0",
+    "vidlink",
+    "vidnest",
+    "vidzee",
+    "vidrock",
+    "strigil"
+  ],
+  "block": [],
+  "min_version_code": 0
+}
